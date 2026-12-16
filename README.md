@@ -1,10 +1,12 @@
-# Industrial Data Valuation: A Research Framework
+# Industrial Data Valuation
 
-*Un cadre de recherche pour classer la valeur d'un portefeuille de données industrielles.*
+**Which dataset would I improve first, and how much would I spend?**
 
-## Research question
+I compare eight datasets across 17 criteria in my MSc research. I use the ranking to choose where to investigate. Then I test whether a specific improvement pays for itself.
 
-How can a portfolio of industrial datasets be valued as an intangible asset in a way that is transparent, reproducible and honest about its uncertainty? The framework scores each dataset on 17 compliance criteria, values it with three approaches (cost, market, income) and turns the result into a **relative ranking** for deciding where to act first, not a price.
+[Try the demo](https://huggingface.co/spaces/Kukai-7/industrial-data-valuation-demo) · [Inspect the data](https://huggingface.co/datasets/Kukai-7/synthetic-industrial-data-valuation) · [Read the investment case](notebooks/03_quality_and_value.ipynb)
+
+In a separate synthetic example, I can restore 12 missing machine IDs. At ten avoided downtime hours a year, I would fund the repair. At five hours, I would pass. The notebook shows exactly where the decision changes.
 
 ## What's in this repository
 
